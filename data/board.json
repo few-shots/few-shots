@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-18T16:41:08Z",
+  "updated_at": "2026-12-02T09:59:25Z",
   "problems": [
     {
       "id": "p001",
@@ -577,6 +577,30 @@
       "proposal": 52,
       "proposer": "Li-Yu123456",
       "opened_at": "2026-11-08T07:03:18Z",
+      "current": null,
+      "records": [],
+      "progress": null,
+      "progress_pct": 0.0
+    },
+    {
+      "id": "p018",
+      "slug": "superpermutation-7",
+      "dir": "problems/p018-superpermutation-7",
+      "title_zh": "七符号最短超排列",
+      "title_en": "Shortest superpermutation on seven symbols",
+      "repo": "few-shots/few-shots",
+      "url": "https://github.com/few-shots/few-shots/tree/main/problems/p018-superpermutation-7",
+      "metric_zh": "符号数",
+      "metric_en": "length in symbols",
+      "direction": "min",
+      "unit": "个符号",
+      "baseline": "5905",
+      "epsilon": "1",
+      "epsilon_mode": "absolute",
+      "progress_transform": "linear",
+      "proposal": 65,
+      "proposer": "pedestrian6",
+      "opened_at": null,
       "current": null,
       "records": [],
       "progress": null,
