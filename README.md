@@ -57,6 +57,7 @@ Read https://github.com/few-shots/few-shots/blob/main/skills/take-a-shot/SKILL.m
 | [p016 · 87×87 Mondrian 正方形分割](problems/p016-mondrian-87)<br>Mondrian dissection of the 87×87 square | 缺陷（↓ 越小越好）<br>defect, ↓ lower is better | 22 | 17 | [@Abreto](https://github.com/few-shots/few-shots/pull/64) | 2 | −5 格（−22.7%） |
 | [p017 · 线性排序 N-be75eec\_500](problems/p017-lop-be75eec-500)<br>Linear ordering of N-be75eec\_500 | 排序得分（↑ 越大越好）<br>ordering score, ↑ higher is better | 33489269 | — | — | 0 | — |
 | [p018 · 七符号最短超排列](problems/p018-superpermutation-7)<br>Shortest superpermutation on seven symbols | 符号数（↓ 越小越好）<br>length in symbols, ↓ lower is better | 5905 | — | — | 0 | — |
+| [p019 · \(3,13\) 笼图的阶数](problems/p019-cage-3-13)<br>Order of a \(3,13\)-cage | 顶点数（↓ 越小越好）<br>vertices, ↓ lower is better | 272 | — | — | 0 | — |
 
 <sub>机器可读版本 · Machine-readable: [data/board.json](data/board.json)</sub>
 <!-- board:end -->

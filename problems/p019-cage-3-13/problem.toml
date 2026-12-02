@@ -1,0 +1,42 @@
+# Problem metadata. Only the referees can change this file (see .github/CODEOWNERS).
+# Scoring always uses this file on main; changes to it in a PR have no effect.
+
+id = "p019"
+slug = "cage-3-13"
+title_zh = "(3,13) 笼图的阶数"
+title_en = "Order of a (3,13)-cage"
+kind = "certificate"
+sandbox = false
+proposal = 66
+proposer = "pedestrian6"
+
+metric_zh = "顶点数"
+metric_en = "vertices"
+direction = "min"
+progress_unit = "个"
+
+# Hoare's 272-vertex construction, reproduced from Biggs (1998), Example 5.2:
+# https://www.combinatorics.org/ojs/index.php/eljc/article/download/v5i1a1/pdf
+# The maintained record and recent Table 2 give 202 <= n(3,13) <= 272:
+# https://leapsinbounds.org/constants/cage-3-13/
+# https://arxiv.org/html/2511.07247v2#S4
+baseline_score = "272"
+epsilon = "2"                    # 3n = 2m forces even order; the next score is 270.
+epsilon_mode = "absolute"
+progress_transform = "linear"
+
+verifier_timeout_sec = 10
+max_certificate_bytes = 131072    # 128 KiB, including whitespace.
+
+[submission]
+max_files = 8
+max_file_bytes = 262144
+max_shot_md_bytes = 32768
+max_total_bytes = 524288
+
+[params]
+degree = 3
+girth = 13
+max_vertices = 1024               # Input budget, not a mathematical bound.
+max_json_depth = 8
+max_integer_digits = 4            # Enough for every permitted vertex label.
