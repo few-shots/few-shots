@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T10:42:03Z",
+  "updated_at": "2026-12-02T10:42:27Z",
   "problems": [
     {
       "id": "p001",
@@ -624,7 +624,7 @@
       "progress_transform": "linear",
       "proposal": 66,
       "proposer": "pedestrian6",
-      "opened_at": null,
+      "opened_at": "2026-12-02T10:42:15Z",
       "current": null,
       "records": [],
       "progress": null,
