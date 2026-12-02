@@ -1,0 +1,40 @@
+# Machine-readable problem metadata; scoring uses the version on main.
+
+id = "p018"                      # Directory name: <id>-<slug>
+slug = "superpermutation-7"       # Lowercase letters, digits and hyphens
+title_zh = "七符号最短超排列"
+title_en = "Shortest superpermutation on seven symbols"
+kind = "certificate"             # Participants submit data only
+sandbox = false                  # Scored problem
+proposal = 65                    # few-shots/few-shots#65
+proposer = "pedestrian6"          # Proposal author's GitHub login
+
+metric_zh = "符号数"
+metric_en = "length in symbols"
+direction = "min"                # Lower is better
+progress_unit = "个符号"
+
+# Public construction: Andrei Teodorescu (2026), W-0021 in Jay Pantone's
+# Superpermutation Almanac: https://superpermutations.com/w/W-0021
+# Source digits 0..6 were changed to integers 1..7, preserving order.
+# Baseline data retains CC BY 4.0; see baseline/LICENSE-Superpermutation-Almanac.txt.
+baseline_score = "5905"           # Exact rational string
+baseline_kind = "certificate"    # Included certificate reproduces the record
+epsilon = "1"                    # Integer lengths: next improvement is 5904
+epsilon_mode = "absolute"        # Absolute difference in symbols
+progress_transform = "linear"
+
+verifier_timeout_sec = 10         # Hard timeout in seconds
+max_certificate_bytes = 262144    # 256 KiB, inclusive
+
+[submission]                     # Shot directory limits
+max_files = 8
+max_file_bytes = 262144
+max_shot_md_bytes = 32768
+max_total_bytes = 524288
+
+[params]                         # Verifier parameters
+alphabet_size = 7                # Exactly the symbols 1 through 7
+max_length = 32768               # Inclusive word length limit
+max_json_depth = 2               # Root object = 1; word array = 2
+max_integer_digits = 18          # Decimal digits, excluding a minus sign

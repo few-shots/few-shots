@@ -1,0 +1,25 @@
+Baseline data: W-0021, a superpermutation on seven symbols
+Construction: Andrei Teodorescu (2026)
+Source and data attribution: Jay Pantone's Superpermutation Almanac
+Record: https://superpermutations.com/w/W-0021
+Original text: https://superpermutations.com/w/W-0021/download/text
+Author announcement:
+https://groups.google.com/g/superpermutators/c/D5sKkV2jBuc/m/MYVQA8UsAQAJ
+
+The source license notice is reproduced verbatim:
+Data under CC BY 4.0.
+
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Modification: each original ASCII digit 0 through 6 is replaced by the
+integer one greater, preserving the order, and stored in a JSON array
+under the single key word. The mathematical construction is unchanged.
+The source describes the word as reconstructed from public sources.
+The original text has 5,905 bytes and no line ending. Its SHA-256 is:
+ad3203800b59628a7e8c00cb19f21a9a35c4a208689bb1ca4d55e18a742c48e5
+
+The derived baseline/certificate.json retains CC BY 4.0. It is not
+relicensed under the repository's CC0 license for participant shots.
+This attribution does not imply endorsement by the creator or the Almanac.
