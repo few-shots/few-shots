@@ -1,0 +1,18 @@
+Baseline source and licence
+
+Proposal: https://github.com/few-shots/few-shots/issues/66
+Proposer: pedestrian6
+Mathematical construction: M. J. Hoare, described in Norman Biggs,
+Constructions for cubic graphs with large girth (1998), Example 5.2.
+https://www.combinatorics.org/ojs/index.php/eljc/article/download/v5i1a1/pdf
+
+The baseline was independently regenerated from the affine-neighbour formulas
+with label(a,b) = 17(a-1)+b. It matches the proposal's labelled edge list.
+Original proposal licence statement (verbatim):
+
+本提案的 JSON 边表由上述公式独立生成，以 CC0 1.0 提供。构造归功于 Hoare，生成脚本和验证器草稿以 Apache-2.0 提供。下面另有公开的稀疏图证书可供评审交叉核对。评审也可直接使用公式重建这次使用的编号和边表。[公开证书](https://github.com/daniel-munro/leaps-in-bounds/blob/main/certificates/cage/cage-3-13-upper-272.yml) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) · [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)
+
+The JSON edge list was computed from the formulas above and is offered under CC0 1.0. Credit Hoare for the construction. The generator and the draft verifier are offered under Apache-2.0. Referees can reconstruct the labelled baseline directly from the formulas or cross-check the parameters against the linked public certificate.
+
+CC0 1.0 legal text is provided in the repository's LICENSE-DATA.
+https://creativecommons.org/publicdomain/zero/1.0/

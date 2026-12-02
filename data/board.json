@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T09:59:57Z",
+  "updated_at": "2026-12-02T10:42:03Z",
   "problems": [
     {
       "id": "p001",
@@ -601,6 +601,30 @@
       "proposal": 65,
       "proposer": "pedestrian6",
       "opened_at": "2026-12-02T09:59:39Z",
+      "current": null,
+      "records": [],
+      "progress": null,
+      "progress_pct": 0.0
+    },
+    {
+      "id": "p019",
+      "slug": "cage-3-13",
+      "dir": "problems/p019-cage-3-13",
+      "title_zh": "(3,13) 笼图的阶数",
+      "title_en": "Order of a (3,13)-cage",
+      "repo": "few-shots/few-shots",
+      "url": "https://github.com/few-shots/few-shots/tree/main/problems/p019-cage-3-13",
+      "metric_zh": "顶点数",
+      "metric_en": "vertices",
+      "direction": "min",
+      "unit": "个",
+      "baseline": "272",
+      "epsilon": "2",
+      "epsilon_mode": "absolute",
+      "progress_transform": "linear",
+      "proposal": 66,
+      "proposer": "pedestrian6",
+      "opened_at": null,
       "current": null,
       "records": [],
       "progress": null,
